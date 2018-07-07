@@ -1,4 +1,4 @@
-#Welcome to the Portfolio_Optimization wiki!
+# Welcome to the Portfolio_Optimization wiki!
 
 ## Abstract
 The aim of this project was to optimize a portfolio using the forecasted returns after comparison
